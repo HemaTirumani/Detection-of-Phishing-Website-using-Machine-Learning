@@ -438,9 +438,3 @@ This project demonstrates practical experience with:
 **GitHub:** https://github.com/HemaTirumani
 
 **LinkedIn:** https://www.linkedin.com/in/hema-varshitha-tirumani-2420ab259/
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
